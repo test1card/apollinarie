@@ -37,17 +37,17 @@
   // ------------------------------------------------------------------
   const UI_EXTRA = {
     ru: {
-      copyEmail: 'скопировать адрес', // VOICE
-      copied: 'скопировано. жду письма :)', // VOICE
-      zoom: 'ближе', // VOICE
+      copyEmail: 'скопировать адрес',
+      copied: 'скопировано',
+      zoom: 'ближе',
       prevPhoto: 'Предыдущее фото',
       nextPhoto: 'Следующее фото',
       lightboxLabel: 'Просмотр фотографии'
     },
     en: {
-      copyEmail: 'copy address', // VOICE
-      copied: 'copied. looking forward to your email :)', // VOICE
-      zoom: 'closer', // VOICE
+      copyEmail: 'copy address',
+      copied: 'copied',
+      zoom: 'closer',
       prevPhoto: 'Previous photo',
       nextPhoto: 'Next photo',
       lightboxLabel: 'Photo viewer'
@@ -66,37 +66,31 @@
       nav: 'Разделы портфолио',
       foot: 'Полина Воробьева / Избранные работы',
       footRight: 'Слово за вами',
-      close: 'назад к буквам', // VOICE
-      drawerFooter: 'четыре слова обо мне. остальное — при встрече :)', // VOICE
-      next: 'следующее слово', // VOICE
-      bonusCount: (n) => `+${n} лишн${n === 1 ? 'ее' : 'их'}`, // VOICE
-      // Пасхалки: слова из «Личности» и кейсов, спрятанные в «мусорных» буквах
+      close: 'назад к буквам',
+      drawerFooter: '',
+      next: 'дальше',
+      bonusCount: (n) => `+${n}`,
+      // Пасхалки: слова из «Личности» и кейсов, спрятанные в сетке
       bonus: [
-        { id: 'pug', word: 'МОПС', r: 6, c: 1, dr: 0, dc: 1, note: 'мопс найден. это не раздел, это любовь :)' },
-        { id: 'baudelaire', word: 'БОДЛЕР', r: 3, c: 0, dr: 1, dc: 0, note: 'Бодлер. если вы нашли его в филворде — нам точно будет о чём поговорить.' },
-        { id: 'aang', word: 'ААНГ', r: 2, c: 4, dr: 1, dc: 1, note: 'последний маг воздуха нашёлся. любимый фандом, без вопросов.' },
-        { id: 'krug', word: 'КРУГ', r: 0, c: 6, dr: 0, dc: 1, note: 'Михаил Круг. guilty pleasure, о котором теперь знаем мы оба.' },
-        { id: 'night', word: 'НОЧЬ', r: 2, c: 11, dr: 1, dc: 0, note: 'звёзды лучше видно ночью. а эту ночь лучше видно в кейсах.', action: 'к Алисе →', target: 'alice' }
+        { id: 'pug', word: 'МОПС', r: 6, c: 1, dr: 0, dc: 1, note: 'мопсы — отдельная любовь' },
+        { id: 'baudelaire', word: 'БОДЛЕР', r: 3, c: 0, dr: 1, dc: 0, note: 'Бодлер. за внимательность отдельный плюс' },
+        { id: 'aang', word: 'ААНГ', r: 2, c: 4, dr: 1, dc: 1, note: 'Аанг. любимый мультсериал' },
+        { id: 'krug', word: 'КРУГ', r: 0, c: 6, dr: 0, dc: 1, note: 'Михаил Круг. в «Личности» всё объяснено' },
+        { id: 'night', word: 'НОЧЬ', r: 2, c: 11, dr: 1, dc: 0, note: 'та самая ночь Алисы', action: 'открыть кейс →', target: 'alice' }
       ],
       // Секретная фраза: проступает из оставшихся букв после 04 / 04
       secret: 'ПИШИТЕМНЕ',
-      voice: { // VOICE
-        found: [
-          '',
-          'первое слово найдено. дальше будет проще — проверено.',
-          'два из четырёх. вы ищете быстрее, чем согласовывают брифы.',
-          'осталось одно. оно точно где-то здесь, честно.'
-        ],
-        finaleKicker: '04 / 04 — все слова найдены',
-        finaleTitle: 'пишите мне.',
-        finaleText: 'это прятали оставшиеся буквы. обещаю найти нужные слова и для ответа :)',
+      voice: {
+        found: ['', '', '', ''],
+        finaleKicker: '04 / 04',
+        finaleTitle: 'пишите мне',
+        finaleText: 'все четыре слова найдены. если есть проект — я в телеграме',
         finaleCta: 'написать в Telegram ↗',
-        finaleBack: 'ещё посмотреть на буквы',
+        finaleBack: 'вернуться к буквам',
         workLead: 'пять проектов, в которых слова обрели форму',
-        experienceLead: 'где я искала нужные слова до того, как вы сюда пришли',
+        experienceLead: 'агентства, фриланс и учёба',
         contactLead: 'иногда лучшие слова — это «Привет, хочешь поучаствовать в проекте?...»',
-        footnoteMark: 'мелким шрифтом',
-        console: 'привет, любопытный человек. раз уж вы заглянули в консоль — вот короткий путь: t.me/apollinarierie :)'
+        footnoteMark: 'мелким шрифтом'
       },
       words: [
         { id: 'work', word: 'КЕЙСЫ', r: 1, c: 1, dr: 0, dc: 1 },
@@ -262,35 +256,29 @@
       nav: 'Portfolio sections',
       foot: 'Polina Vorobyeva / Selected work',
       footRight: 'Over to you',
-      close: 'back to the letters', // VOICE
-      drawerFooter: 'four words about me. the rest is for when we meet :)', // VOICE
-      next: 'next word', // VOICE
-      bonusCount: (n) => `+${n} extra`, // VOICE
+      close: 'back to the letters',
+      drawerFooter: '',
+      next: 'next',
+      bonusCount: (n) => `+${n}`,
       bonus: [
-        { id: 'pug', word: 'PUG', r: 3, c: 5, dr: 0, dc: 1, note: 'a pug! not a section, just love :)' },
-        { id: 'baudelaire', word: 'BAUDELAIRE', r: 1, c: 0, dr: 1, dc: 0, note: 'Baudelaire. if you found him in a word search, we’ll definitely have things to talk about.' },
-        { id: 'aang', word: 'AANG', r: 2, c: 9, dr: 1, dc: 0, note: 'the last airbender has been found. favourite fandom, no questions asked.' },
-        { id: 'krug', word: 'KRUG', r: 8, c: 2, dr: 0, dc: 1, note: 'Mikhail Krug. a guilty pleasure that only the two of us know about now.' },
-        { id: 'night', word: 'NIGHT', r: 2, c: 10, dr: 1, dc: 0, note: 'stars shine brighter at night. this one shines brightest in my work.', action: 'to Alice →', target: 'alice' }
+        { id: 'pug', word: 'PUG', r: 3, c: 5, dr: 0, dc: 1, note: 'pugs have a special place here' },
+        { id: 'baudelaire', word: 'BAUDELAIRE', r: 1, c: 0, dr: 1, dc: 0, note: 'Baudelaire. extra points for spotting him' },
+        { id: 'aang', word: 'AANG', r: 2, c: 9, dr: 1, dc: 0, note: 'Aang. favourite show' },
+        { id: 'krug', word: 'KRUG', r: 8, c: 2, dr: 0, dc: 1, note: 'Mikhail Krug. explained under Personality' },
+        { id: 'night', word: 'NIGHT', r: 2, c: 10, dr: 1, dc: 0, note: 'Alice’s birthday night', action: 'open case →', target: 'alice' }
       ],
       secret: 'SAYHELLO',
-      voice: { // VOICE
-        found: [
-          '',
-          'first word found. it gets easier from here — trust me.',
-          'two out of four. you’re faster than most brief approvals.',
-          'one left. it’s definitely in there, promise.'
-        ],
-        finaleKicker: '04 / 04 — all words found',
-        finaleTitle: 'say hello.',
-        finaleText: 'that’s what the leftover letters were hiding. i promise to find the right words for my reply too :)',
+      voice: {
+        found: ['', '', '', ''],
+        finaleKicker: '04 / 04',
+        finaleTitle: 'say hello',
+        finaleText: 'all four words found. if you have a project in mind, find me on Telegram',
         finaleCta: 'message me on Telegram ↗',
         finaleBack: 'back to the letters',
         workLead: 'five projects where words took shape',
-        experienceLead: 'where i was finding the right words before you got here',
+        experienceLead: 'agencies, freelance and study',
         contactLead: 'sometimes the best words are “Hey, want to jump on a project?...”',
-        footnoteMark: 'small print',
-        console: 'hello, curious person. since you’ve made it to the console, here’s the shortcut: t.me/apollinarierie :)'
+        footnoteMark: 'small print'
       },
       words: [
         { id: 'work', word: 'WORK', r: 10, c: 4, dr: 0, dc: 1 },
@@ -1474,12 +1462,6 @@
     $('chapterClose').addEventListener('click', closeChapter);
     $('chapterBack').addEventListener('click', closeChapter);
     $('finaleBack').addEventListener('click', closeFinale);
-
-    try {
-      console.log(`%c${SITE_DATA.ru.voice.console}\n%c${SITE_DATA.en.voice.console}`,
-        'font: 600 14px/1.5 Unbounded, sans-serif; color: #8D2E48',
-        'font: italic 13px/1.5 Lora, serif; color: #224F10');
-    } catch (_) { /* no console, no problem */ }
 
     $('lightboxClose').addEventListener('click', closeLightbox);
     $('lightboxPrev').addEventListener('click', () => stepLightbox(-1));
