@@ -869,9 +869,6 @@
       const span = document.createElement('span');
       span.className = 'letter';
       span.textContent = flatLetters[i];
-      if (wordCellSet.has(i)) {
-        span.classList.add('is-target');
-      }
       const secretIdx = secretCells.indexOf(i);
       if (secretIdx !== -1) {
         span.classList.add('is-secret');
