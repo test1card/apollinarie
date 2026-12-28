@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#EAF0DC">
+  <title>Полина Воробьева — Креатив, Коммуникации, Бренд, Копирайтинг</title>
+  <meta name="description" content="профессионально ищу нужные слова. теперь ваша очередь :)">
+  <link rel="canonical" href="https://test1card.github.io/apollinarie/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://test1card.github.io/apollinarie/">
+  <meta property="og:site_name" content="Полина Воробьева">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Полина Воробьева — Креатив, Коммуникации, Бренд, Копирайтинг">
+  <meta property="og:description" content="профессионально ищу нужные слова. теперь ваша очередь :)">
+  <meta property="og:image" content="https://test1card.github.io/apollinarie/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://test1card.github.io/apollinarie/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23EAF0DC'/%3E%3Crect x='12' y='12' width='16' height='16' rx='4' fill='%23224F10'/%3E%3Crect x='36' y='12' width='16' height='16' rx='4' fill='%238D2E48'/%3E%3Crect x='12' y='36' width='16' height='16' rx='4' fill='%238D2E48'/%3E%3Crect x='36' y='36' width='16' height='16' rx='4' fill='%23224F10'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./fonts.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <main class="stage" id="stage">
+    <header class="topbar">
+      <div class="identity">
+        <span class="brand" id="brand">Полина Воробьева</span>
+        <span class="job" id="job">Креатив, Коммуникации, Бренд, Копирайтинг</span>
+      </div>
+      <div class="topbar-controls">
+        <span class="counter-wrap">
+          <span class="counter" id="counter" aria-live="polite">00 / 04</span>
+          <span class="bonus-counter" id="bonusCounter" hidden></span>
+        </span>
+        <nav class="locale" aria-label="Language">
+          <button type="button" class="locale-btn" id="btnRu" data-lang="ru" aria-pressed="true" lang="ru">RU</button>
+          <span class="locale-sep" aria-hidden="true">/</span>
+          <button type="button" class="locale-btn" id="btnEn" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        </nav>
+      </div>
+    </header>
+
+    <section class="masthead" aria-label="Intro">
+      <h1 class="headline" id="headline"></h1>
+    </section>
+
+    <section class="wall-stage" aria-label="Филворд">
+      <div class="board" id="board">
+        <div class="letters" id="letters" aria-hidden="true"></div>
+        <svg class="marks" id="marks" aria-hidden="true"></svg>
+        <div class="hotspots" id="hotspots"></div>
+      </div>
+    </section>
+
+    <!-- Margin note: the site's voice, appears after finds -->
+    <aside class="margin-note" id="marginNote" role="status" aria-live="polite" hidden>
+      <svg class="margin-note-arrow" viewBox="0 0 40 28" aria-hidden="true"><path d="M3 24 C 12 22, 24 16, 34 5 M 26 6 L 34 5 L 33 13"/></svg>
+      <p class="margin-note-text" id="marginNoteText"></p>
+      <button type="button" class="margin-note-action" id="marginNoteAction" hidden></button>
+    </aside>
+
+    <!-- Finale card: appears after 04 / 04 -->
+    <aside class="finale" id="finale" role="dialog" aria-labelledby="finaleTitle" hidden>
+      <p class="finale-kicker" id="finaleKicker"></p>
+      <p class="finale-title" id="finaleTitle"></p>
+      <p class="finale-text" id="finaleText"></p>
+      <div class="finale-actions">
+        <a class="finale-cta" id="finaleCta" href="https://t.me/apollinarierie" target="_blank" rel="noopener noreferrer"></a>
+        <button type="button" class="finale-back" id="finaleBack"></button>
+      </div>
+    </aside>
+
+    <nav class="dock" id="dock" aria-label="Разделы портфолио"></nav>
+  </main>
+
+  <section class="chapter" id="chapter" role="dialog" aria-modal="true" aria-labelledby="chapterTitle" hidden inert>
+    <header class="chapter-bar">
+      <div class="chapter-bar-left">
+        <button type="button" class="chapter-back" id="chapterBack">
+          <span aria-hidden="true">←</span>
+          <span id="chapterBackLabel">Полина Воробьева</span>
+        </button>
+        <nav class="chapter-tabs" id="chapterTabs" aria-label="Разделы портфолио"></nav>
+      </div>
+      <div class="chapter-bar-right">
+        <nav class="locale locale--chapter" aria-label="Language">
+          <button type="button" class="locale-btn" id="btnRuChapter" data-lang="ru" aria-pressed="true" lang="ru">RU</button>
+          <span class="locale-sep" aria-hidden="true">/</span>
+          <button type="button" class="locale-btn" id="btnEnChapter" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        </nav>
+        <button type="button" class="chapter-close" id="chapterClose">
+          <span class="chapter-close-label" id="chapterCloseLabel">назад к буквам</span>
+          <span class="chapter-close-x" aria-hidden="true">×</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="chapter-scroll" id="chapterScroll">
+      <div class="chapter-inner" id="chapterBody"></div>
+      <footer class="chapter-foot" id="chapterFoot"></footer>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden inert>
+    <div class="lightbox-bar">
+      <span class="lightbox-meta" id="lightboxMeta"></span>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Закрыть">
+        <span class="chapter-close-key" aria-hidden="true">ESC</span>
+        <span aria-hidden="true">×</span>
+      </button>
+    </div>
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Предыдущее фото">←</button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="">
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Следующее фото">→</button>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
