@@ -93,8 +93,8 @@
         finaleCta: 'написать в Telegram ↗',
         finaleBack: 'ещё посмотреть на буквы',
         workLead: 'пять проектов, в которых слова обрели форму',
-        experienceLead: 'где я искала нужные слова до того, как вы сюда пришли.',
-        contactLead: 'иногда лучшие слова — это «Привет, хочешь поучаствовать в проекте…;)»',
+        experienceLead: 'где я искала нужные слова до того, как вы сюда пришли',
+        contactLead: 'иногда лучшие слова — это «Привет, хочешь поучаствовать в проекте?...»',
         footnoteMark: 'мелким шрифтом',
         console: 'привет, любопытный человек. раз уж вы заглянули в консоль — вот короткий путь: t.me/apollinarierie :)'
       },
@@ -287,8 +287,8 @@
         finaleCta: 'message me on Telegram ↗',
         finaleBack: 'back to the letters',
         workLead: 'five projects where words took shape',
-        experienceLead: 'where i was finding the right words before you got here.',
-        contactLead: 'sometimes the best words are “Hey, want to jump on a project…;)”',
+        experienceLead: 'where i was finding the right words before you got here',
+        contactLead: 'sometimes the best words are “Hey, want to jump on a project?...”',
         footnoteMark: 'small print',
         console: 'hello, curious person. since you’ve made it to the console, here’s the shortcut: t.me/apollinarierie :)'
       },
@@ -869,6 +869,9 @@
       const span = document.createElement('span');
       span.className = 'letter';
       span.textContent = flatLetters[i];
+      if (wordCellSet.has(i)) {
+        span.classList.add('is-target');
+      }
       const secretIdx = secretCells.indexOf(i);
       if (secretIdx !== -1) {
         span.classList.add('is-secret');
