@@ -199,7 +199,7 @@
                   '2026 — н.в.',
                   'JOURNEY',
                   'Креативный копирайтер',
-                  'Веду креативное направление проектов ключевого клиента: от концепций, нейминга и коммуникационных механик до презентации и защиты идей.'
+                  'Работаю с ключевыми клиентами агентства. Создаю концепции, нейминги, активации и презентую идеи клиентам.'
                 ],
                 [
                   '2024 — 2026',
@@ -387,7 +387,7 @@
                   '2026 — present',
                   'JOURNEY',
                   'Creative copywriter',
-                  'Lead creative development for a key agency client, from concepts, naming and activation mechanics to presenting and pitching ideas.'
+                  'Work with the agency’s key clients. Create concepts, naming, and activations, and present ideas to clients.'
                 ],
                 [
                   '2024 — 2026',
@@ -476,7 +476,7 @@
     let s = String(str);
     s = s.replace(/(\d) +(\d)/g, '$1\u00A0$2');
     s = s.replace(/(№) +(\d)/g, '$1\u00A0$2');
-    s = s.replace(/(\d+\+?) +(года|лет|гостей|посетителей|города|городов|октября|мая|проектов|слова|слов|words|projects|guests|cities|visitors|October|May)\b/giu, '$1\u00A0$2');
+    s = s.replace(/(\d+\+?) +(года|лет|гостей|посетителей|города|городов|октября|мая|проектов|слова|слов|words|projects|guests|cities|visitors|October|May)(?=$|[ \u00A0.,!?;:»")—–-])/giu, '$1\u00A0$2');
     s = s.replace(/ +× +/g, '\u00A0×\u00A0');
     s = s.replace(/ +— +/g, '\u00A0— ');
     s = s.replace(/ +([:;]\))/g, '\u00A0$1');
